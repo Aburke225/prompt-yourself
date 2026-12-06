@@ -5,12 +5,12 @@
  "updated": "2026-10-20",
  "scores": {
   "gemini-flash-lite-latest": 10.0,
-  "gemini-flash-latest": 7.5,
+  "gemini-flash-latest": 6.25,
   "openai/gpt-oss-120b": 10.0,
-  "qwen/qwen3.8-27b": 9.92,
-  "openai/gpt-oss-20b": 9.76,
+  "qwen/qwen3.8-27b": 9.96,
+  "openai/gpt-oss-20b": 7.38,
   "openrouter/free": 8.97,
-  "nvidia/nemotron-3-ultra-550b-a55b:free": 10.0,
+  "nvidia/nemotron-3-ultra-550b-a55b:free": 8.12,
   "google/gemma-4-31b-it:free": 10.0
  },
  "order": [
