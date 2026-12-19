@@ -5,12 +5,12 @@
  "updated": "2026-12-16",
  "scores": {
   "gemini-flash-lite-latest": 10.0,
-  "gemini-flash-latest": 5.64,
-  "openai/gpt-oss-120b": 9.98,
-  "qwen/qwen3.8-27b": 9.87,
-  "openai/gpt-oss-20b": 8.38,
-  "openrouter/free": 7.43,
-  "nvidia/nemotron-3-ultra-550b-a55b:free": 9.97,
+  "gemini-flash-latest": 5.32,
+  "openai/gpt-oss-120b": 9.99,
+  "qwen/qwen3.8-27b": 9.93,
+  "openai/gpt-oss-20b": 9.19,
+  "openrouter/free": 8.71,
+  "nvidia/nemotron-3-ultra-550b-a55b:free": 9.98,
   "google/gemma-4-31b-it:free": 10.0
  },
  "order": [
