@@ -4,13 +4,13 @@
  "openrouter": "google/gemma-4-31b-it:free",
  "updated": "2026-12-16",
  "scores": {
-  "gemini-flash-lite-latest": 6.88,
-  "gemini-flash-latest": 5.15,
+  "gemini-flash-lite-latest": 8.44,
+  "gemini-flash-latest": 7.58,
   "openai/gpt-oss-120b": 10.0,
   "qwen/qwen3.8-27b": 10.0,
-  "openai/gpt-oss-20b": 9.99,
-  "openrouter/free": 9.84,
-  "nvidia/nemotron-3-ultra-550b-a55b:free": 5.64,
+  "openai/gpt-oss-20b": 10.0,
+  "openrouter/free": 9.29,
+  "nvidia/nemotron-3-ultra-550b-a55b:free": 7.82,
   "google/gemma-4-31b-it:free": 10.0
  },
  "order": [
